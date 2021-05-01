@@ -14,7 +14,6 @@ When the ["Give certain cloud variables special behaviours depending on the name
 | `☁ set server ip` | Setting `☁ set server ip` will change the cloud server IP. | 2021-02-07 |
 | `☁ url` | Contains the current URL of the web page. | 2021-03-16 |
 | `☁ local storage ...` | If you're using a custom cloud server, variables whose names start with `☁ local storage` will be saved in localStorage. | 2020-06-01 |
-| `☁ redirect` | When you set `☁ redirect` to a URL, the project will be redirected to that URL (like clicking a link). However, this means your project can no longer run. | 2021-02-07 |
 | `☁ username` | When set, it changes the value reported by the username block. | 2021-03-16 |
 | Other | If you're using a cloud server, all other cloud variables will be saved in the cloud. Otherwise, the cloud variables will be saved in localStorage. | 2020-06-01 |
 
