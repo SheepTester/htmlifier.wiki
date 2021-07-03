@@ -30,7 +30,7 @@ As a third alternative that avoids the command line, you can try out a [Chrome e
 
 ## Hosting publicly
 
-You can also host the files publicly so that anyone in the world can view your project.
+You can also host the files publicly so that anyone in the world can view your project. Note that there's a slight (~1 minute) delay whenever you make a change before you can see those changes live, so I strongly recommend using a local web server if you intend on changing the files frequently.
 
 I recommend using [GitHub Pages](https://pages.github.com/). After creating a GitHub account, you can create a new repository:
 
