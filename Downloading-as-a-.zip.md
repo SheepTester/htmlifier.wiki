@@ -26,7 +26,7 @@ http-server
 
 and then open http://localhost:8080/ in the browser.
 
-Finally, you can try out a [Chrome extension](https://chrome.google.com/webstore/detail/web-server-for-chrome/ofhbbkphhbklhfoeikjpcbhemlocgigb?hl=en) to start a local web server. I've never tried it myself though.
+As a third alternative that avoids the command line, you can try out a [Chrome extension](https://chrome.google.com/webstore/detail/web-server-for-chrome/ofhbbkphhbklhfoeikjpcbhemlocgigb?hl=en) to start a local web server. I've never tried it myself though.
 
 ## Hosting publicly
 
